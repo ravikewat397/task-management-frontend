@@ -1,0 +1,6 @@
+{
+  "name": "Worklog",
+  "description": "Responsive React task tracker consuming a REST API with routing, validated forms, and resilient loading and error states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
